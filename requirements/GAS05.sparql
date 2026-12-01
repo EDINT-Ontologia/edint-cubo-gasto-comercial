@@ -5,11 +5,13 @@ PREFIX qb: <http://purl.org/linked-data/cube#>
 PREFIX edintdimension: <https://edint.es/def/dimension#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX edintmeasure: <https://edint.es/def/measure#>
+PREFIX exdataset: <https://example.org/recurso/dataset/>
+
 
 SELECT ?nationality ?nationalityLabel (SUM(?amount) AS ?totalExpenditure)
 WHERE {
   ?obs a qb:Observation ;
-       qb:dataSet edintgast:dataset1 ;
+       qb:dataSet exdataset:DS_CommercialExpenditure ;
        edintdimension:refAdminRegion ?region ;
        edintdimension:refPeriod ?period ;
        edintdimension:nationality ?nationality ;

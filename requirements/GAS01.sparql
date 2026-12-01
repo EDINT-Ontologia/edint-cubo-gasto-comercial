@@ -4,11 +4,12 @@ PREFIX edintgast: <https://edint.es/def/cubo-gasto-comercial#>
 PREFIX qb: <http://purl.org/linked-data/cube#>
 PREFIX edintdimension: <https://edint.es/def/dimension#>
 PREFIX edintmeasure: <https://edint.es/def/measure#>
+PREFIX exdataset: <https://example.org/recurso/dataset/>
 
 SELECT ?obs ?amount
 WHERE {
   ?obs a qb:Observation ;
-       qb:dataSet edintgast:dataset1 ;
+       qb:dataSet exdataset:DS_CommercialExpenditure ;
        edintdimension:refAdminRegion ?region ;
        edintdimension:refPeriod ?period ;
        edintmeasure:expenditureAmount ?amount .
