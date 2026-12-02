@@ -298,10 +298,6 @@ Additionally, several vocabularies and code lists are reused to describe the dif
 
     <owl:ObjectProperty rdf:about="http://purl.org/linked-data/sdmx/2009/dimension#refPeriod"/>
 
-    <!-- http://purl.org/linked-data/sdmx/2009/measure#obsValue -->
-
-    <owl:ObjectProperty rdf:about="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-
 
     <!-- http://www.w3.org/2004/02/skos/core#inScheme -->
 
