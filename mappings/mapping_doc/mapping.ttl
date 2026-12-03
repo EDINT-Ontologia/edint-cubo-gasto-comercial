@@ -36,7 +36,7 @@
 @prefix edintdimension: <http://vocab.linkeddata.es/datosabiertos/def/dimension#>.
 @prefix edintmeasure: <http://vocab.linkeddata.es/datosabiertos/def/measure#>.
 @prefix d2rq: <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#>.
-@prefix schema: <http://schema.org/>.
+@prefix schema: <https://schema.org/>.
 @prefix formats: <http://www.w3.org/ns/formats/>.
 @prefix comp: <http://semweb.mmlab.be/ns/rml-compression#>.
 @prefix fnml: <http://semweb.mmlab.be/ns/fnml#>.
