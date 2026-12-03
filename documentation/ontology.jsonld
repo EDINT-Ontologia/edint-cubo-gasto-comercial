@@ -371,10 +371,10 @@
   } ],
   "http://purl.org/dc/terms/bibliographicCitation" : [ {
     "@language" : "es",
-    "@value" : "Cubo de Datos EDINT de Gasto Comercial. EDINT. Revisión: v0.2.1."
+    "@value" : "Cubo de Datos EDINT de Gasto Comercial. EDINT. Revisión: v0.2.2."
   }, {
     "@language" : "en",
-    "@value" : "EDINT Commercial Expenditure Data Cube. EDINT. Revision: v0.2.1."
+    "@value" : "EDINT Commercial Expenditure Data Cube. EDINT. Revision: v0.2.2."
   } ],
   "http://purl.org/dc/terms/created" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -402,14 +402,14 @@
   } ],
   "http://purl.org/dc/terms/issued" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-09-17"
+    "@value" : "2026-12-03"
   } ],
   "http://purl.org/dc/terms/license" : [ {
     "@id" : "https://creativecommons.org/licenses/by-sa/4.0/"
   } ],
   "http://purl.org/dc/terms/modified" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-09-17"
+    "@value" : "2026-12-03"
   } ],
   "http://purl.org/dc/terms/publisher" : [ {
     "@id" : "_:genid7"
@@ -443,13 +443,13 @@
     "@id" : "http://purl.org/linked-data/cube"
   } ],
   "http://www.w3.org/2002/07/owl#priorVersion" : [ {
-    "@id" : "https://github.com/EDINT-Ontologia/edint-cubo-gasto-comercial/releases/tag/v0.2.0"
+    "@id" : "https://github.com/EDINT-Ontologia/edint-cubo-gasto-comercial/releases/tag/v0.2.1"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://edint.es/def/cubo-gasto-comercial/0.2.1"
+    "@id" : "https://edint.es/def/cubo-gasto-comercial/0.2.2"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "0.2.1"
+    "@value" : "0.2.2"
   } ],
   "https://schema.org/codeRepository" : [ {
     "@id" : "https://github.com/EDINT-Ontologia/edint-cubo-gasto-comercial"
