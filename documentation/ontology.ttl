@@ -57,47 +57,47 @@ Additionally, several vocabularies and code lists are reused to describe the dif
                                                                                              _:genid11 ,
                                                                                              _:genid12 .
 
-_:genid1 <http://xmlns.com/foaf/0.1/name> "Lucía Sánchez" ;
+_:genid1 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
-_:genid2 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" ;
+_:genid2 <http://xmlns.com/foaf/0.1/name> "Oscar Corcho" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
 _:genid3 <http://xmlns.com/foaf/0.1/name> "Socorro Bernardos" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
-_:genid4 <http://xmlns.com/foaf/0.1/name> "Oscar Corcho" ;
+_:genid4 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
-_:genid5 <http://xmlns.com/foaf/0.1/name> "Diego Conde" ;
+_:genid5 <http://xmlns.com/foaf/0.1/name> "Lucía Sánchez" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
-_:genid6 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" ;
+_:genid6 <http://xmlns.com/foaf/0.1/name> "Diego Conde" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 
 _:genid7 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> ;
           <http://xmlns.com/foaf/0.1/name> "FEMP" ;
           <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 
-_:genid8 rdfs:label "OWL-Time"@en ,
-                     "OWL-Time"@es ;
-          <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.w3.org/2006/time> .
+_:genid8 rdfs:label "W3C Data Cube"@en ,
+                     "W3C Data Cube"@es ;
+          <https://w3id.org/widoco/vocab#vocabularyIRI> <http://purl.org/linked-data/cube> .
 
-_:genid9 rdfs:label "Dimensiones EDINT"@es ,
-                     "EDINT Dimensions"@en ;
-          <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/dimension> .
+_:genid9 rdfs:label "EDINT Measures"@en ,
+                     "Medidas EDINT"@es ;
+          <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/measure> .
 
-_:genid10 rdfs:label "EDINT Measures"@en ,
-                      "Medidas EDINT"@es ;
-           <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/measure> .
+_:genid10 rdfs:label "Dimensiones EDINT"@es ,
+                      "EDINT Dimensions"@en ;
+           <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/dimension> .
 
-_:genid11 rdfs:label "W3C Data Cube"@en ,
-                      "W3C Data Cube"@es ;
-           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://purl.org/linked-data/cube> .
-
-_:genid12 rdfs:label "Territorio (esadm)"@es ,
+_:genid11 rdfs:label "Territorio (esadm)"@es ,
                       "Territory (esadm)"@en ;
            <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio> .
+
+_:genid12 rdfs:label "OWL-Time"@en ,
+                      "OWL-Time"@es ;
+           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.w3.org/2006/time> .
 
 #################################################################
 #    Annotation properties
@@ -109,6 +109,10 @@ _:genid12 rdfs:label "Territorio (esadm)"@es ,
 
 ###  http://purl.org/dc/terms/bibliographicCitation
 <http://purl.org/dc/terms/bibliographicCitation> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/dc/terms/creator
@@ -123,6 +127,14 @@ _:genid12 rdfs:label "Territorio (esadm)"@es ,
 <http://purl.org/dc/terms/issued> rdf:type owl:AnnotationProperty .
 
 
+###  http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/modified
+<http://purl.org/dc/terms/modified> rdf:type owl:AnnotationProperty .
+
+
 ###  http://purl.org/dc/terms/publisher
 <http://purl.org/dc/terms/publisher> rdf:type owl:AnnotationProperty .
 
@@ -131,16 +143,32 @@ _:genid12 rdfs:label "Territorio (esadm)"@es ,
 <http://purl.org/dc/terms/subject> rdf:type owl:AnnotationProperty .
 
 
-###  http://purl.org/linked-data/sdmx/2009/dimension#refArea
-<http://purl.org/linked-data/sdmx/2009/dimension#refArea> rdf:type owl:AnnotationProperty .
+###  http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> rdf:type owl:AnnotationProperty .
 
 
-###  http://purl.org/linked-data/sdmx/2009/dimension#refPeriod
-<http://purl.org/linked-data/sdmx/2009/dimension#refPeriod> rdf:type owl:AnnotationProperty .
+###  http://purl.org/linked-data/cube#codeList
+<http://purl.org/linked-data/cube#codeList> rdf:type owl:AnnotationProperty .
 
 
-###  http://purl.org/linked-data/sdmx/2009/measure#obsValue
-<http://purl.org/linked-data/sdmx/2009/measure#obsValue> rdf:type owl:AnnotationProperty .
+###  http://purl.org/linked-data/cube#component
+<http://purl.org/linked-data/cube#component> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/linked-data/cube#dimension
+<http://purl.org/linked-data/cube#dimension> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/linked-data/cube#measure
+<http://purl.org/linked-data/cube#measure> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/linked-data/cube#order
+<http://purl.org/linked-data/cube#order> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/linked-data/cube#structure
+<http://purl.org/linked-data/cube#structure> rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/vocab/vann/preferredNamespacePrefix
@@ -157,29 +185,6 @@ _:genid12 rdfs:label "Territorio (esadm)"@es ,
 
 ###  http://xmlns.com/foaf/0.1/name
 <http://xmlns.com/foaf/0.1/name> rdf:type owl:AnnotationProperty .
-
-
-###  https://edint.es/def/dimension#refAdminRegion
-<https://edint.es/def/dimension#refAdminRegion> rdf:type owl:AnnotationProperty ;
-                                                rdfs:subPropertyOf <http://purl.org/linked-data/sdmx/2009/dimension#refArea> .
-
-
-###  https://edint.es/def/dimension#refPeriod
-<https://edint.es/def/dimension#refPeriod> rdf:type owl:AnnotationProperty ;
-                                           rdfs:subPropertyOf <http://purl.org/linked-data/sdmx/2009/dimension#refPeriod> ;
-                                           rdfs:range <http://www.w3.org/2006/time#Interval> .
-
-
-###  https://edint.es/def/measure#expenditureAmount
-<https://edint.es/def/measure#expenditureAmount> rdf:type owl:AnnotationProperty ;
-                                                 rdfs:subPropertyOf <http://purl.org/linked-data/sdmx/2009/measure#obsValue> ;
-                                                 rdfs:range xsd:decimal .
-
-
-###  https://edint.es/def/measure#numberOfTransactions
-<https://edint.es/def/measure#numberOfTransactions> rdf:type owl:AnnotationProperty ;
-                                                    rdfs:subPropertyOf <http://purl.org/linked-data/sdmx/2009/measure#obsValue> ;
-                                                    rdfs:range xsd:integer .
 
 
 ###  https://schema.org/affiliation
@@ -223,8 +228,24 @@ _:genid12 rdfs:label "Territorio (esadm)"@es ,
 
 
 #################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+#################################################################
 #    Object Properties
 #################################################################
+
+###  http://purl.org/linked-data/sdmx/2009/dimension#refArea
+<http://purl.org/linked-data/sdmx/2009/dimension#refArea> rdf:type owl:ObjectProperty .
+
+
+###  http://purl.org/linked-data/sdmx/2009/dimension#refPeriod
+<http://purl.org/linked-data/sdmx/2009/dimension#refPeriod> rdf:type owl:ObjectProperty .
+
 
 ###  http://www.w3.org/2004/02/skos/core#inScheme
 <http://www.w3.org/2004/02/skos/core#inScheme> rdf:type owl:ObjectProperty .
@@ -249,6 +270,7 @@ _:genid12 rdfs:label "Territorio (esadm)"@es ,
 
 ###  https://edint.es/def/dimension#refAdminRegion
 <https://edint.es/def/dimension#refAdminRegion> rdf:type owl:ObjectProperty ;
+                                                rdfs:subPropertyOf <http://purl.org/linked-data/sdmx/2009/dimension#refArea> ;
                                                 rdfs:range [ rdf:type owl:Class ;
                                                              owl:unionOf ( <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Barrio>
                                                                            <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Distrito>
@@ -258,32 +280,65 @@ _:genid12 rdfs:label "Territorio (esadm)"@es ,
 
 
 ###  https://edint.es/def/dimension#refPeriod
-<https://edint.es/def/dimension#refPeriod> rdf:type owl:ObjectProperty .
+<https://edint.es/def/dimension#refPeriod> rdf:type owl:ObjectProperty ;
+                                           rdfs:subPropertyOf <http://purl.org/linked-data/sdmx/2009/dimension#refPeriod> ;
+                                           rdfs:range <http://www.w3.org/2006/time#Interval> .
 
 
 ###  https://edint.es/def/dimension#sector
 <https://edint.es/def/dimension#sector> rdf:type owl:ObjectProperty ;
-                                        rdfs:range <http://www.w3.org/2004/02/skos/core#Concept> .
+                                        rdfs:range [ owl:intersectionOf ( <http://www.w3.org/2004/02/skos/core#Concept>
+                                                                          [ rdf:type owl:Restriction ;
+                                                                            owl:onProperty <http://www.w3.org/2004/02/skos/core#inScheme> ;
+                                                                            owl:hasValue <http://datos.gob.es/kos/sector-publico/sector>
+                                                                          ]
+                                                                        ) ;
+                                                     rdf:type owl:Class
+                                                   ] .
 
 
 #################################################################
 #    Data properties
 #################################################################
 
+###  http://purl.org/linked-data/sdmx/2009/dimension#obsValue
+<http://purl.org/linked-data/sdmx/2009/dimension#obsValue> rdf:type owl:DatatypeProperty .
+
+
 ###  https://edint.es/def/measure#expenditureAmount
-<https://edint.es/def/measure#expenditureAmount> rdf:type owl:DatatypeProperty .
+<https://edint.es/def/measure#expenditureAmount> rdf:type owl:DatatypeProperty ;
+                                                 rdfs:subPropertyOf <http://purl.org/linked-data/sdmx/2009/dimension#obsValue> ;
+                                                 rdfs:range xsd:decimal .
 
 
 ###  https://edint.es/def/measure#numberOfTransactions
-<https://edint.es/def/measure#numberOfTransactions> rdf:type owl:DatatypeProperty .
+<https://edint.es/def/measure#numberOfTransactions> rdf:type owl:DatatypeProperty ;
+                                                    rdfs:subPropertyOf <http://purl.org/linked-data/sdmx/2009/dimension#obsValue> ;
+                                                    rdfs:range xsd:integer .
 
 
 #################################################################
 #    Classes
 #################################################################
 
+###  http://purl.org/linked-data/cube#CodedProperty
+<http://purl.org/linked-data/cube#CodedProperty> rdf:type owl:Class .
+
+
+###  http://purl.org/linked-data/cube#DataStructureDefinition
+<http://purl.org/linked-data/cube#DataStructureDefinition> rdf:type owl:Class .
+
+
 ###  http://purl.org/linked-data/cube#Dataset
 <http://purl.org/linked-data/cube#Dataset> rdf:type owl:Class .
+
+
+###  http://purl.org/linked-data/cube#DimensionProperty
+<http://purl.org/linked-data/cube#DimensionProperty> rdf:type owl:Class .
+
+
+###  http://purl.org/linked-data/cube#MeasureProperty
+<http://purl.org/linked-data/cube#MeasureProperty> rdf:type owl:Class .
 
 
 ###  http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Barrio
@@ -300,6 +355,14 @@ _:genid12 rdfs:label "Territorio (esadm)"@es ,
 
 ###  http://www.w3.org/2000/01/rdf-schema#Resource
 rdfs:Resource rdf:type owl:Class .
+
+
+###  http://www.w3.org/2004/02/skos/core#Concept
+<http://www.w3.org/2004/02/skos/core#Concept> rdf:type owl:Class .
+
+
+###  http://www.w3.org/2004/02/skos/core#ConceptScheme
+<http://www.w3.org/2004/02/skos/core#ConceptScheme> rdf:type owl:Class .
 
 
 ###  http://www.w3.org/2006/time#Interval
@@ -327,47 +390,40 @@ rdfs:Resource rdf:type owl:Class .
 ###  https://edint.es/def/cubo-gasto-comercial#DSD_CommercialExpenditure
 :DSD_CommercialExpenditure rdf:type owl:NamedIndividual ,
                                     <http://purl.org/linked-data/cube#DataStructureDefinition> ;
-                           <http://purl.org/linked-data/cube#component> _:genid21 ,
-                                                                        _:genid22 ,
-                                                                        _:genid23 ,
-                                                                        _:genid24 ,
-                                                                        _:genid25 ,
+                           <http://purl.org/linked-data/cube#component> _:genid25 ,
                                                                         _:genid26 ,
-                                                                        _:genid27 .
+                                                                        _:genid27 ,
+                                                                        _:genid28 ,
+                                                                        _:genid29 ,
+                                                                        _:genid30 ,
+                                                                        _:genid31 .
 
-_:genid21 <http://purl.org/linked-data/cube#measure> <https://edint.es/def/measure#numberOfTransactions> ;
-           <http://purl.org/linked-data/cube#order> 7 .
-
-_:genid22 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dimension#refPeriod> ;
+_:genid25 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dimension#refPeriod> ;
            <http://purl.org/linked-data/cube#order> 4 .
 
-_:genid23 <http://purl.org/linked-data/cube#measure> <https://edint.es/def/measure#expenditureAmount> ;
-           <http://purl.org/linked-data/cube#order> 6 .
-
-_:genid24 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dimension#refAdminRegion> ;
+_:genid26 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dimension#refAdminRegion> ;
            <http://purl.org/linked-data/cube#order> 1 .
 
-_:genid25 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dimension#sector> ;
-           <http://purl.org/linked-data/cube#order> 2 .
+_:genid27 <http://purl.org/linked-data/cube#measure> <https://edint.es/def/measure#numberOfTransactions> ;
+           <http://purl.org/linked-data/cube#order> 7 .
 
-_:genid26 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dimension#economicActivity> ;
+_:genid28 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dimension#economicActivity> ;
            <http://purl.org/linked-data/cube#order> 3 .
 
-_:genid27 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dimension#nationality> ;
+_:genid29 <http://purl.org/linked-data/cube#measure> <https://edint.es/def/measure#expenditureAmount> ;
+           <http://purl.org/linked-data/cube#order> 6 .
+
+_:genid30 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dimension#nationality> ;
            <http://purl.org/linked-data/cube#order> 5 .
 
-
-###  https://edint.es/def/cubo-gasto-comercial#dataset1
-:dataset1 rdf:type owl:NamedIndividual ,
-                   <http://purl.org/linked-data/cube#DataSet> ;
-          <http://purl.org/linked-data/cube#structure> :DSD_CommercialExpenditure .
+_:genid31 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dimension#sector> ;
+           <http://purl.org/linked-data/cube#order> 2 .
 
 
 ###  https://edint.es/def/dimension#economicActivity
 <https://edint.es/def/dimension#economicActivity> rdf:type owl:NamedIndividual ,
                                                            <http://purl.org/linked-data/cube#CodedProperty> ,
-                                                           <http://purl.org/linked-data/cube#DimensionProperty> ;
-                                                  <http://purl.org/linked-data/cube#codeList> <http://lod.ine.es/kos/cnae/CNAE-2025> .
+                                                           <http://purl.org/linked-data/cube#DimensionProperty> .
 
 
 ###  https://edint.es/def/dimension#nationality
@@ -388,8 +444,7 @@ _:genid27 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dim
 ###  https://edint.es/def/dimension#sector
 <https://edint.es/def/dimension#sector> rdf:type owl:NamedIndividual ,
                                                  <http://purl.org/linked-data/cube#CodedProperty> ,
-                                                 <http://purl.org/linked-data/cube#DimensionProperty> ;
-                                        <http://purl.org/linked-data/cube#codeList> <http://datos.gob.es/kos/sector-publico/sector> .
+                                                 <http://purl.org/linked-data/cube#DimensionProperty> .
 
 
 ###  https://edint.es/def/measure#expenditureAmount
@@ -408,16 +463,12 @@ _:genid27 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dim
                                                                <http://purl.org/linked-data/cube#structure> :DSD_CommercialExpenditure .
 
 
-###  https://oeg.fi.upm.es/
-<https://oeg.fi.upm.es/> rdf:type owl:NamedIndividual ;
-                         <http://xmlns.com/foaf/0.1/name> "Ontology Engineering Group, UPM" .
-
-
 #################################################################
 #    Annotations
 #################################################################
 
-<https://edint.es/def/dimension#economicActivity> rdfs:comment "Actividad económica representada mediante una clasificación controlada como la CNAE."@es ,
+<https://edint.es/def/dimension#economicActivity> <http://purl.org/linked-data/cube#codeList> <http://lod.ine.es/kos/cnae/CNAE-2025> ;
+                                                  rdfs:comment "Actividad económica representada mediante una clasificación controlada como la CNAE."@es ,
                                                                "Economic activity represented using a controlled classification such as CNAE."@en ;
                                                   rdfs:label "Actividad económica"@es ,
                                                              "Economic activity"@en .
@@ -441,8 +492,9 @@ _:genid27 <http://purl.org/linked-data/cube#dimension> <https://edint.es/def/dim
                                                       "Reference Period"@en .
 
 
-<https://edint.es/def/dimension#sector> rdfs:comment "Sector temático asociado a la observación de empleo."@es ,
-                                                     "Thematic sector associated with the employment observation."@en ;
+<https://edint.es/def/dimension#sector> <http://purl.org/linked-data/cube#codeList> <http://datos.gob.es/kos/sector-publico/sector> ;
+                                        rdfs:comment "Sector temático asociado a la observación de gasto comercial."@es ,
+                                                     "Thematic sector associated with the commercial expenditure observation."@en ;
                                         rdfs:label "Sector"@en ,
                                                    "Sector"@es .
 

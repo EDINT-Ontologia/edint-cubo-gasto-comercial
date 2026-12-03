@@ -11,11 +11,7 @@
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:vocab="https://w3id.org/widoco/vocab#"
-     xmlns:schema="https://schema.org/"
-     xmlns:measure="https://edint.es/def/measure#"
-     xmlns:measure2="http://purl.org/linked-data/sdmx/2009/measure#"
-     xmlns:dimension="http://purl.org/linked-data/sdmx/2009/dimension#"
-     xmlns:dimension1="https://edint.es/def/dimension#">
+     xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/cubo-gasto-comercial">
         <owl:versionIRI rdf:resource="https://edint.es/def/cubo-gasto-comercial/0.2.1"/>
         <owl:imports rdf:resource="http://purl.org/linked-data/cube"/>
@@ -68,11 +64,11 @@ Additionally, several vocabularies and code lists are reused to describe the dif
         <vocab:vocabularyLabel rdf:nodeID="genid12"/>
     </owl:Ontology>
     <rdf:Description rdf:nodeID="genid1">
-        <foaf:name>Lucía Sánchez</foaf:name>
+        <foaf:name>Edna Ruckhaus</foaf:name>
         <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid2">
-        <foaf:name>Edna Ruckhaus</foaf:name>
+        <foaf:name>Oscar Corcho</foaf:name>
         <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid3">
@@ -80,15 +76,15 @@ Additionally, several vocabularies and code lists are reused to describe the dif
         <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid4">
-        <foaf:name>Oscar Corcho</foaf:name>
+        <foaf:name>Daniel Doña</foaf:name>
         <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid5">
-        <foaf:name>Diego Conde</foaf:name>
+        <foaf:name>Lucía Sánchez</foaf:name>
         <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid6">
-        <foaf:name>Daniel Doña</foaf:name>
+        <foaf:name>Diego Conde</foaf:name>
         <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid7">
@@ -97,29 +93,29 @@ Additionally, several vocabularies and code lists are reused to describe the dif
         <schema:affiliation>Federación Española de Municipios y Provincias</schema:affiliation>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid8">
-        <rdfs:label xml:lang="en">OWL-Time</rdfs:label>
-        <rdfs:label xml:lang="es">OWL-Time</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="http://www.w3.org/2006/time"/>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid9">
-        <rdfs:label xml:lang="es">Dimensiones EDINT</rdfs:label>
-        <rdfs:label xml:lang="en">EDINT Dimensions</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/dimension"/>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid10">
-        <rdfs:label xml:lang="en">EDINT Measures</rdfs:label>
-        <rdfs:label xml:lang="es">Medidas EDINT</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/measure"/>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid11">
         <rdfs:label xml:lang="en">W3C Data Cube</rdfs:label>
         <rdfs:label xml:lang="es">W3C Data Cube</rdfs:label>
         <vocab:vocabularyIRI rdf:resource="http://purl.org/linked-data/cube"/>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid12">
+    <rdf:Description rdf:nodeID="genid9">
+        <rdfs:label xml:lang="en">EDINT Measures</rdfs:label>
+        <rdfs:label xml:lang="es">Medidas EDINT</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/measure"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid10">
+        <rdfs:label xml:lang="es">Dimensiones EDINT</rdfs:label>
+        <rdfs:label xml:lang="en">EDINT Dimensions</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/dimension"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid11">
         <rdfs:label xml:lang="es">Territorio (esadm)</rdfs:label>
         <rdfs:label xml:lang="en">Territory (esadm)</rdfs:label>
         <vocab:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid12">
+        <rdfs:label xml:lang="en">OWL-Time</rdfs:label>
+        <rdfs:label xml:lang="es">OWL-Time</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="http://www.w3.org/2006/time"/>
     </rdf:Description>
     
 
@@ -150,6 +146,13 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     
 
 
+    <!-- http://purl.org/dc/terms/created -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
     <!-- http://purl.org/dc/terms/creator -->
 
 
@@ -171,6 +174,20 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     
 
 
+    <!-- http://purl.org/dc/terms/license -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
     <!-- http://purl.org/dc/terms/publisher -->
 
 
@@ -185,24 +202,52 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     
 
 
-    <!-- http://purl.org/linked-data/sdmx/2009/dimension#refArea -->
+    <!-- http://purl.org/dc/terms/title -->
 
 
-    <owl:AnnotationProperty rdf:about="http://purl.org/linked-data/sdmx/2009/dimension#refArea"/>
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
     
 
 
-    <!-- http://purl.org/linked-data/sdmx/2009/dimension#refPeriod -->
+    <!-- http://purl.org/linked-data/cube#codeList -->
 
 
-    <owl:AnnotationProperty rdf:about="http://purl.org/linked-data/sdmx/2009/dimension#refPeriod"/>
+    <owl:AnnotationProperty rdf:about="http://purl.org/linked-data/cube#codeList"/>
     
 
 
-    <!-- http://purl.org/linked-data/sdmx/2009/measure#obsValue -->
+    <!-- http://purl.org/linked-data/cube#component -->
 
 
-    <owl:AnnotationProperty rdf:about="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
+    <owl:AnnotationProperty rdf:about="http://purl.org/linked-data/cube#component"/>
+    
+
+
+    <!-- http://purl.org/linked-data/cube#dimension -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/linked-data/cube#dimension"/>
+    
+
+
+    <!-- http://purl.org/linked-data/cube#measure -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/linked-data/cube#measure"/>
+    
+
+
+    <!-- http://purl.org/linked-data/cube#order -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/linked-data/cube#order"/>
+    
+
+
+    <!-- http://purl.org/linked-data/cube#structure -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/linked-data/cube#structure"/>
     
 
 
@@ -231,45 +276,6 @@ Additionally, several vocabularies and code lists are reused to describe the dif
 
 
     <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/name"/>
-    
-
-
-    <!-- https://edint.es/def/dimension#refAdminRegion -->
-
-
-    <owl:AnnotationProperty rdf:about="https://edint.es/def/dimension#refAdminRegion">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/dimension#refArea"/>
-    </owl:AnnotationProperty>
-    
-
-
-    <!-- https://edint.es/def/dimension#refPeriod -->
-
-
-    <owl:AnnotationProperty rdf:about="https://edint.es/def/dimension#refPeriod">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/dimension#refPeriod"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2006/time#Interval"/>
-    </owl:AnnotationProperty>
-    
-
-
-    <!-- https://edint.es/def/measure#expenditureAmount -->
-
-
-    <owl:AnnotationProperty rdf:about="https://edint.es/def/measure#expenditureAmount">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-    </owl:AnnotationProperty>
-    
-
-
-    <!-- https://edint.es/def/measure#numberOfTransactions -->
-
-
-    <owl:AnnotationProperty rdf:about="https://edint.es/def/measure#numberOfTransactions">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-    </owl:AnnotationProperty>
     
 
 
@@ -346,12 +352,45 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
     // Object Properties
     //
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
 
+    
+
+
+    <!-- http://purl.org/linked-data/sdmx/2009/dimension#refArea -->
+
+
+    <owl:ObjectProperty rdf:about="http://purl.org/linked-data/sdmx/2009/dimension#refArea"/>
+    
+
+
+    <!-- http://purl.org/linked-data/sdmx/2009/dimension#refPeriod -->
+
+
+    <owl:ObjectProperty rdf:about="http://purl.org/linked-data/sdmx/2009/dimension#refPeriod"/>
     
 
 
@@ -394,6 +433,7 @@ Additionally, several vocabularies and code lists are reused to describe the dif
 
 
     <owl:ObjectProperty rdf:about="https://edint.es/def/dimension#refAdminRegion">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/dimension#refArea"/>
         <rdfs:range>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
@@ -410,7 +450,10 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     <!-- https://edint.es/def/dimension#refPeriod -->
 
 
-    <owl:ObjectProperty rdf:about="https://edint.es/def/dimension#refPeriod"/>
+    <owl:ObjectProperty rdf:about="https://edint.es/def/dimension#refPeriod">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/dimension#refPeriod"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2006/time#Interval"/>
+    </owl:ObjectProperty>
     
 
 
@@ -418,7 +461,17 @@ Additionally, several vocabularies and code lists are reused to describe the dif
 
 
     <owl:ObjectProperty rdf:about="https://edint.es/def/dimension#sector">
-        <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.w3.org/2004/02/skos/core#inScheme"/>
+                        <owl:hasValue rdf:resource="http://datos.gob.es/kos/sector-publico/sector"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:range>
     </owl:ObjectProperty>
     
 
@@ -435,17 +488,30 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     
 
 
+    <!-- http://purl.org/linked-data/sdmx/2009/dimension#obsValue -->
+
+
+    <owl:DatatypeProperty rdf:about="http://purl.org/linked-data/sdmx/2009/dimension#obsValue"/>
+    
+
+
     <!-- https://edint.es/def/measure#expenditureAmount -->
 
 
-    <owl:DatatypeProperty rdf:about="https://edint.es/def/measure#expenditureAmount"/>
+    <owl:DatatypeProperty rdf:about="https://edint.es/def/measure#expenditureAmount">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/dimension#obsValue"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
     
 
 
     <!-- https://edint.es/def/measure#numberOfTransactions -->
 
 
-    <owl:DatatypeProperty rdf:about="https://edint.es/def/measure#numberOfTransactions"/>
+    <owl:DatatypeProperty rdf:about="https://edint.es/def/measure#numberOfTransactions">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/dimension#obsValue"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
     
 
 
@@ -461,10 +527,38 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     
 
 
+    <!-- http://purl.org/linked-data/cube#CodedProperty -->
+
+
+    <owl:Class rdf:about="http://purl.org/linked-data/cube#CodedProperty"/>
+    
+
+
+    <!-- http://purl.org/linked-data/cube#DataStructureDefinition -->
+
+
+    <owl:Class rdf:about="http://purl.org/linked-data/cube#DataStructureDefinition"/>
+    
+
+
     <!-- http://purl.org/linked-data/cube#Dataset -->
 
 
     <owl:Class rdf:about="http://purl.org/linked-data/cube#Dataset"/>
+    
+
+
+    <!-- http://purl.org/linked-data/cube#DimensionProperty -->
+
+
+    <owl:Class rdf:about="http://purl.org/linked-data/cube#DimensionProperty"/>
+    
+
+
+    <!-- http://purl.org/linked-data/cube#MeasureProperty -->
+
+
+    <owl:Class rdf:about="http://purl.org/linked-data/cube#MeasureProperty"/>
     
 
 
@@ -493,6 +587,20 @@ Additionally, several vocabularies and code lists are reused to describe the dif
 
 
     <owl:Class rdf:about="http://www.w3.org/2000/01/rdf-schema#Resource"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#Concept -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#ConceptScheme -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     
 
 
@@ -545,52 +653,42 @@ Additionally, several vocabularies and code lists are reused to describe the dif
 
     <owl:NamedIndividual rdf:about="https://edint.es/def/cubo-gasto-comercial#DSD_CommercialExpenditure">
         <rdf:type rdf:resource="http://purl.org/linked-data/cube#DataStructureDefinition"/>
-        <cube:component rdf:nodeID="genid21"/>
-        <cube:component rdf:nodeID="genid22"/>
-        <cube:component rdf:nodeID="genid23"/>
-        <cube:component rdf:nodeID="genid24"/>
         <cube:component rdf:nodeID="genid25"/>
         <cube:component rdf:nodeID="genid26"/>
         <cube:component rdf:nodeID="genid27"/>
+        <cube:component rdf:nodeID="genid28"/>
+        <cube:component rdf:nodeID="genid29"/>
+        <cube:component rdf:nodeID="genid30"/>
+        <cube:component rdf:nodeID="genid31"/>
     </owl:NamedIndividual>
-    <rdf:Description rdf:nodeID="genid21">
-        <cube:measure rdf:resource="https://edint.es/def/measure#numberOfTransactions"/>
-        <cube:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</cube:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid22">
+    <rdf:Description rdf:nodeID="genid25">
         <cube:dimension rdf:resource="https://edint.es/def/dimension#refPeriod"/>
         <cube:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</cube:order>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid23">
-        <cube:measure rdf:resource="https://edint.es/def/measure#expenditureAmount"/>
-        <cube:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</cube:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid24">
+    <rdf:Description rdf:nodeID="genid26">
         <cube:dimension rdf:resource="https://edint.es/def/dimension#refAdminRegion"/>
         <cube:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cube:order>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid25">
-        <cube:dimension rdf:resource="https://edint.es/def/dimension#sector"/>
-        <cube:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cube:order>
+    <rdf:Description rdf:nodeID="genid27">
+        <cube:measure rdf:resource="https://edint.es/def/measure#numberOfTransactions"/>
+        <cube:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</cube:order>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid26">
+    <rdf:Description rdf:nodeID="genid28">
         <cube:dimension rdf:resource="https://edint.es/def/dimension#economicActivity"/>
         <cube:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cube:order>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid27">
+    <rdf:Description rdf:nodeID="genid29">
+        <cube:measure rdf:resource="https://edint.es/def/measure#expenditureAmount"/>
+        <cube:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</cube:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid30">
         <cube:dimension rdf:resource="https://edint.es/def/dimension#nationality"/>
         <cube:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</cube:order>
     </rdf:Description>
-    
-
-
-    <!-- https://edint.es/def/cubo-gasto-comercial#dataset1 -->
-
-
-    <owl:NamedIndividual rdf:about="https://edint.es/def/cubo-gasto-comercial#dataset1">
-        <rdf:type rdf:resource="http://purl.org/linked-data/cube#DataSet"/>
-        <cube:structure rdf:resource="https://edint.es/def/cubo-gasto-comercial#DSD_CommercialExpenditure"/>
-    </owl:NamedIndividual>
+    <rdf:Description rdf:nodeID="genid31">
+        <cube:dimension rdf:resource="https://edint.es/def/dimension#sector"/>
+        <cube:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cube:order>
+    </rdf:Description>
     
 
 
@@ -600,7 +698,6 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     <owl:NamedIndividual rdf:about="https://edint.es/def/dimension#economicActivity">
         <rdf:type rdf:resource="http://purl.org/linked-data/cube#CodedProperty"/>
         <rdf:type rdf:resource="http://purl.org/linked-data/cube#DimensionProperty"/>
-        <cube:codeList rdf:resource="http://lod.ine.es/kos/cnae/CNAE-2025"/>
     </owl:NamedIndividual>
     
 
@@ -638,7 +735,6 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     <owl:NamedIndividual rdf:about="https://edint.es/def/dimension#sector">
         <rdf:type rdf:resource="http://purl.org/linked-data/cube#CodedProperty"/>
         <rdf:type rdf:resource="http://purl.org/linked-data/cube#DimensionProperty"/>
-        <cube:codeList rdf:resource="http://datos.gob.es/kos/sector-publico/sector"/>
     </owl:NamedIndividual>
     
 
@@ -671,15 +767,6 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     
 
 
-    <!-- https://oeg.fi.upm.es/ -->
-
-
-    <owl:NamedIndividual rdf:about="https://oeg.fi.upm.es/">
-        <foaf:name>Ontology Engineering Group, UPM</foaf:name>
-    </owl:NamedIndividual>
-    
-
-
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -690,6 +777,7 @@ Additionally, several vocabularies and code lists are reused to describe the dif
 
 
     <rdf:Description rdf:about="https://edint.es/def/dimension#economicActivity">
+        <cube:codeList rdf:resource="http://lod.ine.es/kos/cnae/CNAE-2025"/>
         <rdfs:comment xml:lang="es">Actividad económica representada mediante una clasificación controlada como la CNAE.</rdfs:comment>
         <rdfs:comment xml:lang="en">Economic activity represented using a controlled classification such as CNAE.</rdfs:comment>
         <rdfs:label xml:lang="es">Actividad económica</rdfs:label>
@@ -714,8 +802,9 @@ Additionally, several vocabularies and code lists are reused to describe the dif
         <rdfs:label xml:lang="en">Reference Period</rdfs:label>
     </rdf:Description>
     <rdf:Description rdf:about="https://edint.es/def/dimension#sector">
-        <rdfs:comment xml:lang="es">Sector temático asociado a la observación de empleo.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Thematic sector associated with the employment observation.</rdfs:comment>
+        <cube:codeList rdf:resource="http://datos.gob.es/kos/sector-publico/sector"/>
+        <rdfs:comment xml:lang="es">Sector temático asociado a la observación de gasto comercial.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Thematic sector associated with the commercial expenditure observation.</rdfs:comment>
         <rdfs:label xml:lang="en">Sector</rdfs:label>
         <rdfs:label xml:lang="es">Sector</rdfs:label>
     </rdf:Description>

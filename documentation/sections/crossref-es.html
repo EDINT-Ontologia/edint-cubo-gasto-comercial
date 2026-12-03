@@ -5,6 +5,7 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
  <ul class="hlist">
   <li><a href="#https://edint.es/def/dimension#economicActivity" title="https://edint.es/def/dimension#economicActivity"> <span>Actividad económica</span> </a></li>
   <li><a href="#https://edint.es/def/dimension#nationality" title="https://edint.es/def/dimension#nationality"> <span>Nacionalidad</span> </a></li>
+  <li><a href="#https://edint.es/def/dimension#refPeriod" title="https://edint.es/def/dimension#refPeriod"> <span>Periodo de Referencia</span> </a></li>
   <li><a href="#https://edint.es/def/dimension#refAdminRegion" title="https://edint.es/def/dimension#refAdminRegion"> <span>Región Administrativa de Referencia</span> </a></li>
   <li><a href="#https://edint.es/def/dimension#sector" title="https://edint.es/def/dimension#sector"> <span>Sector</span> </a></li>
  </ul>
@@ -40,18 +41,42 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
    </dl>
   </div>
  </div>
+ <div class="entity" id="https://edint.es/def/dimension#refPeriod">
+  <h3>Periodo de Referencia<sup class="type-op" title="Propiedad entre objetos">op</sup> <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#objectproperties">Índice de propiedades de objetos</a> </span></h3>
+  <p><strong>IRI:</strong> https://edint.es/def/dimension#refPeriod</p>
+  <div class="description">
+   <dl>
+    <dt>tiene superpropiedades</dt>
+    <dd>
+     <a href="http://purl.org/linked-data/sdmx/2009/dimension#refPeriod" target="_blank" title="http://purl.org/linked-data/sdmx/2009/dimension#refPeriod">ref Period</a> <sup class="type-op" title="Propiedad entre objetos">op</sup>
+    </dd>
+    <dt>rango</dt>
+    <dd>
+     <a href="http://www.w3.org/2006/time#Interval" target="_blank" title="http://www.w3.org/2006/time#Interval">Interval</a> <sup class="type-c" title="clase">c</sup>
+    </dd>
+    <dt>también definida por</dt>
+    <dd>
+     <a href="#https://edint.es/def/dimension#refPeriod">Individuo</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="https://edint.es/def/dimension#refAdminRegion">
   <h3>Región Administrativa de Referencia<sup class="type-op" title="Propiedad entre objetos">op</sup> <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#objectproperties">Índice de propiedades de objetos</a> </span></h3>
   <p><strong>IRI:</strong> https://edint.es/def/dimension#refAdminRegion</p>
   <div class="description">
    <dl>
+    <dt>tiene superpropiedades</dt>
+    <dd>
+     <a href="http://purl.org/linked-data/sdmx/2009/dimension#refArea" target="_blank" title="http://purl.org/linked-data/sdmx/2009/dimension#refArea">ref Area</a> <sup class="type-op" title="Propiedad entre objetos">op</sup>
+    </dd>
     <dt>rango</dt>
     <dd>
      <a href="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Barrio" target="_blank" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Barrio">Barrio</a> <sup class="type-c" title="clase">c</sup> <span class="logic">or</span> <a href="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Distrito" target="_blank" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Distrito">Distrito</a> <sup class="type-c" title="clase">c</sup> <span class="logic">or</span> <a href="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Municipio" target="_blank" title="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Municipio">Municipio</a> <sup class="type-c" title="clase">c</sup>
     </dd>
     <dt>también definida por</dt>
     <dd>
-     <a href="#https://edint.es/def/dimension#refAdminRegion">propiedad de anotación</a>, <a href="#https://edint.es/def/dimension#refAdminRegion">Individuo</a>
+     <a href="#https://edint.es/def/dimension#refAdminRegion">Individuo</a>
     </dd>
    </dl>
   </div>
@@ -63,11 +88,57 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
    <dl>
     <dt>rango</dt>
     <dd>
-     <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="clase">c</sup>
+     <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="clase">c</sup> <span class="logic">and</span> (<a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-op" title="Propiedad entre objetos">op</sup> <span class="logic">value</span> <a href="#http://datos.gob.es/kos/sector-publico/sector" title="http://datos.gob.es/kos/sector-publico/sector">sector</a> <sup class="type-ni" title="Individuo">ni</sup>)
     </dd>
     <dt>también definida por</dt>
     <dd>
      <a href="#https://edint.es/def/dimension#sector">Individuo</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
+ <h3 id="dataproperties-headline" class="list">Propiedades de datos</h3>
+ <ul class="hlist">
+  <li><a href="#https://edint.es/def/measure#expenditureAmount" title="https://edint.es/def/measure#expenditureAmount"> <span>Importe del Gasto</span> </a></li>
+  <li><a href="#https://edint.es/def/measure#numberOfTransactions" title="https://edint.es/def/measure#numberOfTransactions"> <span>Número de transacciones</span> </a></li>
+ </ul>
+ <div class="entity" id="https://edint.es/def/measure#expenditureAmount">
+  <h3>Importe del Gasto<sup class="type-dp" title="Propiedad de datos">dp</sup> <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a> </span></h3>
+  <p><strong>IRI:</strong> https://edint.es/def/measure#expenditureAmount</p>
+  <div class="description">
+   <dl>
+    <dt>tiene superpropiedades</dt>
+    <dd>
+     <a href="http://purl.org/linked-data/sdmx/2009/dimension#obsValue" target="_blank" title="http://purl.org/linked-data/sdmx/2009/dimension#obsValue">obs Value</a> <sup class="type-dp" title="Propiedad de datos">dp</sup>
+    </dd>
+    <dt>rango</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#decimal" target="_blank" title="http://www.w3.org/2001/XMLSchema#decimal">decimal</a>
+    </dd>
+    <dt>también definida por</dt>
+    <dd>
+     <a href="#https://edint.es/def/measure#expenditureAmount">Individuo</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://edint.es/def/measure#numberOfTransactions">
+  <h3>Número de transacciones<sup class="type-dp" title="Propiedad de datos">dp</sup> <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#dataproperties">Índice de propiedades de datos</a> </span></h3>
+  <p><strong>IRI:</strong> https://edint.es/def/measure#numberOfTransactions</p>
+  <div class="description">
+   <dl>
+    <dt>tiene superpropiedades</dt>
+    <dd>
+     <a href="http://purl.org/linked-data/sdmx/2009/dimension#obsValue" target="_blank" title="http://purl.org/linked-data/sdmx/2009/dimension#obsValue">obs Value</a> <sup class="type-dp" title="Propiedad de datos">dp</sup>
+    </dd>
+    <dt>rango</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank" title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
+    </dd>
+    <dt>también definida por</dt>
+    <dd>
+     <a href="#https://edint.es/def/measure#numberOfTransactions">Individuo</a>
     </dd>
    </dl>
   </div>
@@ -79,8 +150,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
   <li><a href="#http://lod.ine.es/kos/cnae/CNAE-2025" title="http://lod.ine.es/kos/cnae/CNAE-2025"> <span>C N A E 2025</span> </a></li>
   <li><a href="#https://example.org/recurso/dataset/DS_CommercialExpenditure" title="https://example.org/recurso/dataset/DS_CommercialExpenditure"> <span>D S Commercial Expenditure</span> </a></li>
   <li><a href="#DSD_CommercialExpenditure" title="https://edint.es/def/cubo-gasto-comercial#DSD_CommercialExpenditure"> <span>D S D Commercial Expenditure</span> </a></li>
-  <li><a href="#dataset1" title="https://edint.es/def/cubo-gasto-comercial#dataset1"> <span>dataset1</span> </a></li>
-  <li><a href="#https://oeg.fi.upm.es/" title="https://oeg.fi.upm.es/"> <span>https://oeg.fi.upm.es/</span> </a></li>
   <li><a href="#https://edint.es/def/measure#expenditureAmount" title="https://edint.es/def/measure#expenditureAmount"> <span>Importe del Gasto</span> </a></li>
   <li><a href="#https://edint.es/def/dimension#nationality" title="https://edint.es/def/dimension#nationality"> <span>Nacionalidad</span> </a></li>
   <li><a href="#https://edint.es/def/measure#numberOfTransactions" title="https://edint.es/def/measure#numberOfTransactions"> <span>Número de transacciones</span> </a></li>
@@ -145,24 +214,6 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
    </dd>
   </dl>
  </div>
- <div class="entity" id="dataset1">
-  <h3>dataset1<sup class="type-ni" title="Individuo">ni</sup> <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#namedindividuals">Índice de individuos</a> </span></h3>
-  <p><strong>IRI:</strong> https://edint.es/def/cubo-gasto-comercial#dataset1</p>
-  <dl class="description">
-   <dt>pertenece a</dt>
-   <dd>
-    <a href="http://purl.org/linked-data/cube#DataSet" target="_blank" title="http://purl.org/linked-data/cube#DataSet">Data set</a> <sup class="type-c" title="clase">c</sup>
-   </dd>
-   <dt>hechos</dt>
-   <dd>
-    <a href="http://purl.org/linked-data/cube#structure" target="_blank" title="http://purl.org/linked-data/cube#structure">structure</a> <sup class="type-op" title="Propiedad entre objetos">op</sup> <a href="#DSD_CommercialExpenditure" title="https://edint.es/def/cubo-gasto-comercial#DSD_CommercialExpenditure">D S D Commercial Expenditure</a> <sup class="type-ni" title="Individuo">ni</sup>
-   </dd>
-  </dl>
- </div>
- <div class="entity" id="https://oeg.fi.upm.es/">
-  <h3>https://oeg.fi.upm.es/<sup class="type-ni" title="Individuo">ni</sup> <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#namedindividuals">Índice de individuos</a> </span></h3>
-  <p><strong>IRI:</strong> https://oeg.fi.upm.es/</p>
- </div>
  <div class="entity" id="http://datos.gob.es/kos/sector-publico/sector">
   <h3>sector<sup class="type-ni" title="Individuo">ni</sup> <span class="backlink"> Volver a <a href="#toc">índice</a> o <a href="#namedindividuals">Índice de individuos</a> </span></h3>
   <p><strong>IRI:</strong> http://datos.gob.es/kos/sector-publico/sector</p>
@@ -178,6 +229,7 @@ Esta secci&oacute;n introduce m&aacute;s detalles sobre cada clase y propiedad d
 <div   class="entity">
 <sup class="type-c" title="Clases">c</sup>: Clases <br/>
 <sup class="type-op" title="Propiedades de objeto">op</sup>: Propiedades de objeto <br/>
+<sup class="type-dp" title="Propiedades de datos">dp</sup>: Propiedades de datos <br/>
 <sup class="type-ni" title="Individuos">ni</sup>: Individuos <br/>
 </div>
 </div>
